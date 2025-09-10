@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css" class="css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  
+  <title>Frontend Mentor | Conference ticket generator</title>
+
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <div class="img text-center">
+    <img src="./assets/images/logo-full.svg" class="img-fluid" alt="">
+  </div>
+  <div class="ff d-none">
+  <div class="container">
+  <div class="header text-center px-3 px-sm-0">
+    <h1 class="fs-3 fs-md-2">  Your Journey to Coding Conf <br>2025 Starts Here!</h1>
+    <p class="text-secondary mt-2"> Secure your spot at next year's biggest coding conference. </p>
+  </div>
+</div>
+<div class="wrapper  ">
+<div class="ticket-card">
+  <p>Upload Avatar</p>
+
+<!-- Dropzone -->
+<div id="dropzone" class="dropzone mb-2" role="button" tabindex="0" aria-label="Upload avatar by clicking or dragging a file here">
+<div id="dzPrompt" class="dz-prompt text-center">
+<img src="./assets/images/icon-upload.svg" alt="" class="icon-img mb-2 img-fluid" />
+<div class="fw-semibold">Drag and drop or click to upload</div> 
+</div>
+<input id="avatarInput" type="file" accept="image/png, image/jpeg" class="visually-hidden" />
+<img id="avatarPreview" class="avatar-preview" alt="">
+</div>
+<div class="d-flex align-items-center mb-3">
+  <img src="./assets/images/icon-info.svg" alt="" class="icon-img me-2 img-fluid" style="width:20px; height:auto;" />
+  <p class="hint mb-0 font-size">Upload your photo (JPG or PNG, max size: 500KB).</p>
+</div>
+</div>
+
+<form>
+<div class="mb-3">
+  <label for="fullName" class="form-label">Full Name</label>
+  <input type="text" class="form-control" id="fullName" placeholder="Your full name" required>
+  <div class="invalid-feedback">Please enter your full name.</div>
+</div>
+
+
+<div class="mb-3">
+<label for="email" class="form-label">Email Address</label>
+<input type="email" class="form-control" id="email" placeholder="example@email.com" required />
+<div class="invalid-feedback">Please enter a valid email.</div>
+</div>
+
+
+<div class="mb-4">
+<label for="github" class="form-label">GitHub Username</label>
+<input type="text" class="form-control" id="github" placeholder="@yourusername" required />
+<div class="invalid-feedback">Please enter your GitHub username.</div>
+</div>
+<button type="button" class="btn btn-warning w-100 mb-4" type="submit">Generate My Ticket</button>
+</form>
+</div>
+</div>
+  <!-- Form ends -->
+
+  <!-- tickets -->
+
+<div id="ticketMessage" class="text-center" style="margin-top:32px;">
+  <h1 style="font-size:2.2rem; font-weight:700;">
+    Congrats, <span class="gradient-text" id="ticketName"></span>!<br>
+    Your ticket is ready.
+  </h1>
+  <p style="margin-top: 24px;">
+    We've emailed your ticket to <span class="gradient-text" id="ticketEmail"></span> and will send updates in the run up to the event.
+  </p>
+<div id="ticket" class="ticket ">
+  <div class="ticket-main">
+    <div class="brand">
+      <img src="./assets/images/logo-mark.svg" class="img-fluid" alt="" />
+      <span>Coding Conf</span>
+    </div>
+<div class="meta" id="ticketMeta">Jan 31, 2025 / Austin, TX</div>
+
+    <div class="person">
+      <img id="ticketAvatar" class="person-avatar img-fluid" src="./assets/images/image-avatar.jpg" alt="avatar" />
+      <div>
+        <div id="ticketNameText" class="person-name">Your Name</div>
+        <div id="ticketHandle" class="person-handle">@yourusername</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+  <!-- Generated tickets ends -->
+  <!-- Attribution
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+  -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-2Q9E7bKqXh0g6kYpH2+9sZt+1z4jN1Zl6e6x5c5r5j5j5j5j5j5j5j5j5j5j5j5" crossorigin="anonymous"></script>
+  <script src="main.js"></script>
+</body>
+</html>
